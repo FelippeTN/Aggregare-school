@@ -40,6 +40,8 @@ const defaultPartnerships: Partnership[] = [
   { name: "Acesso GEO", description: "Plataforma de gestão escolar integrada", logo: "🌐", url: "https://gestaoescolaronline.com.br/" },
   { name: "Class App", description: "Comunicação prática entre escola e famílias", logo: "📱", url: "https://www.classapp.com.br/" },
   { name: "Estuda.com", description: "Tecnologia para apoiar alunos e professores", logo: "📝", url: "https://www.estuda.com/" },
+  { name: "Programa Lidere", description: "Desenvolvimento de liderança e habilidades socioemocionais", logo: "🌟", url: "https://www.programalidere.com/" },
+  { name: "Instituto Alfa e Beto", description: "Programas de alfabetização baseados em evidências", logo: "🔤", url: "https://www.alfaebeto.org.br/" },
 ];
 interface AutoplayCarouselProps {
   images?: string[];

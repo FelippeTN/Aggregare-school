@@ -67,7 +67,7 @@ const Footer = () => {
                 onClick={() => scrollToSection('matriculas')}
                 className="block text-primary-foreground/80 hover:text-cyan-blue transition-colors text-sm sm:text-base w-full sm:w-auto"
               >
-                Matrículas 2026
+                Matrículas 2027
               </button>
             </nav>
           </div>
