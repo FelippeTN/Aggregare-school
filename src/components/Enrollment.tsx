@@ -1,11 +1,10 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { GraduationCap, Clock, CheckCircle, Phone, Mail, MapPin, Calendar } from "lucide-react";
-import { Link } from "react-router-dom";
 
 const Enrollment = () => {
-  const openWhatsApp = () => {
-    window.open('https://wa.me/5521972079493?text=Olá! Gostaria de agendar uma visita à Escola Aggregare.', '_blank');
+  const openWhatsApp = (text = 'Olá! Gostaria de agendar uma visita à Escola Aggregare.') => {
+    window.open(`https://wa.me/5521972079493?text=${encodeURIComponent(text)}`, '_blank');
   };
 
   return (
@@ -17,13 +16,11 @@ const Enrollment = () => {
           </h2>
           <p className="text-base sm:text-lg lg:text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed px-2">
             Garante já a vaga do seu filho na melhor escola da região. 
-            Preencha o formulário abaixo e nossa equipe entrará em contato.
+            Fale conosco pelo WhatsApp e agende uma visita.
           </p>
-          <Link to="/cadastro-interesse">
-            <Button className="bg-dark-blue text-dark-blue-foreground hover:bg-dark-blue/90 text-white text-base sm:text-lg px-6 sm:px-8 py-3 sm:py-4 shadow-lg mt-4 sm:mt-3 w-full sm:w-auto">
-              Matrículas Abertas 2026
-            </Button>
-          </Link>
+          <Button onClick={() => openWhatsApp('Olá! Quero saber mais sobre a matrícula.')} className="bg-dark-blue text-dark-blue-foreground hover:bg-dark-blue/90 text-white text-base sm:text-lg px-6 sm:px-8 py-3 sm:py-4 shadow-lg mt-4 sm:mt-3 w-full sm:w-auto">
+            Matrículas Abertas 2027
+          </Button>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 lg:gap-12">
@@ -42,7 +39,7 @@ const Enrollment = () => {
                 <div className="bg-dark-blue/5 rounded-2xl p-4 sm:p-6 lg:p-8">
                   <GraduationCap className="text-primary mx-auto mb-3 sm:mb-4" size={48} />
                   <h3 className="text-lg sm:text-xl font-bold text-foreground mb-2">
-                    Matrículas Abertas para 2026
+                    Matrículas Abertas para 2027
                   </h3>
                   <p className="text-muted-foreground mb-4 sm:mb-6 leading-relaxed text-sm sm:text-base">
                     Não perca a oportunidade de oferecer a melhor educação para seu filho. 
@@ -50,15 +47,14 @@ const Enrollment = () => {
                   </p>
                   
                   <div className="space-y-3 sm:space-y-4">
-                    <Link to="/cadastro-interesse">
-                      <Button 
-                        className="w-full bg-dark-blue hover:bg-dark-blue/90 text-base sm:text-lg py-4 sm:py-6 shadow-lg"
-                        size="lg"
-                      >
-                        <GraduationCap className="mr-2" size={20} />
-                        Cadastrar Interesse Agora
-                      </Button>
-                    </Link>
+                    <Button 
+                      onClick={() => openWhatsApp()}
+                      className="w-full bg-dark-blue hover:bg-dark-blue/90 text-base sm:text-lg py-4 sm:py-6 shadow-lg"
+                      size="lg"
+                    >
+                      <Phone className="mr-2" size={20} />
+                      Agendar Visita via WhatsApp
+                    </Button>
                     
                     <div className="flex items-center justify-center space-x-1 sm:space-x-2 text-xs sm:text-sm text-muted-foreground flex-wrap">
                       <span>●</span>
@@ -68,19 +64,6 @@ const Enrollment = () => {
                       <span>●</span>
                     </div>
                   </div>
-                </div>
-
-                <div className="text-center">
-                  <p className="text-xs sm:text-sm text-muted-foreground mb-3">Prefere falar conosco diretamente?</p>
-                  <Button 
-                    variant="outline" 
-                    onClick={openWhatsApp}
-                    className="border-dark-blue text-dark-blue hover:bg-dark-blue/90 hover:text-white w-full sm:w-auto"
-                    size="lg"
-                  >
-                    <Phone className="mr-2" size={16} />
-                    <span className="text-sm sm:text-base">Agendar Visita via WhatsApp</span>
-                  </Button>
                 </div>
               </div>
             </CardContent>
@@ -142,8 +125,8 @@ const Enrollment = () => {
                       1
                     </div>
                     <div>
-                      <div className="font-medium text-foreground text-sm sm:text-base">Cadastro de Interesse</div>
-                      <div className="text-xs sm:text-sm text-muted-foreground">Preencha o formulário ao lado</div>
+                      <div className="font-medium text-foreground text-sm sm:text-base">Contato via WhatsApp</div>
+                      <div className="text-xs sm:text-sm text-muted-foreground">Fale com nossa equipe</div>
                     </div>
                   </div>
                   

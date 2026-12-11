@@ -7,7 +7,6 @@ import {
 } from "@/components/ui/dropdown-menu";
 import { Menu, X, ChevronDown } from "lucide-react";
 import { useState, useEffect } from "react";
-import { Link } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import logo from '../assets/logo.ico';
 
@@ -281,19 +280,6 @@ const Header = () => {
                 Agendar Visita
               </Button>
             </motion.div>
-            <Link to="/cadastro-interesse">
-              <motion.div
-                whileHover={{ scale: 1.05 }}
-                whileTap={{ scale: 0.95 }}
-              >
-                <Button 
-                  size="sm"
-                  className="bg-gradient-to-r from-primary to-primary/90 hover:from-primary/90 hover:to-primary text-xs lg:text-sm whitespace-nowrap px-3 lg:px-4 shadow-sm hover:shadow-lg transition-all duration-200 font-medium"
-                >
-                  Matricule-se
-                </Button>
-              </motion.div>
-            </Link>
           </motion.div>
 
           <motion.button 
@@ -392,19 +378,6 @@ const Header = () => {
                       Agendar Visita
                     </Button>
                   </motion.div>
-                  <Link to="/cadastro-interesse" className="w-full">
-                    <motion.div
-                      whileHover={{ scale: 1.02 }}
-                      whileTap={{ scale: 0.98 }}
-                    >
-                      <Button 
-                        size="sm"
-                        className="bg-gradient-to-r from-primary to-primary/90 hover:from-primary/90 hover:to-primary w-full font-medium shadow-sm hover:shadow-lg transition-all duration-200"
-                      >
-                        Matricule-se
-                      </Button>
-                    </motion.div>
-                  </Link>
                 </motion.div>
                 </nav>
               </motion.div>

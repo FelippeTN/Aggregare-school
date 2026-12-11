@@ -1,6 +1,5 @@
 import { Button } from "@/components/ui/button";
 import { GraduationCap, Users, Award, ChevronDown } from "lucide-react";
-import { Link } from "react-router-dom";
 import { CountUp } from "countup.js";
 import heroImage from "@/assets/kids_playing.jpg";
 import heroImageMobile from "@/assets/kid_studying.jpg";
@@ -115,7 +114,7 @@ const Hero = () => {
             animate={{ y: 0, opacity: 1 }}
             transition={{ duration: 1, delay: 0.05, ease: "easeOut" }}
           >
-            <Link to="/cadastro-interesse">
+            <a href="https://wa.me/5521972079493?text=Olá! Quero saber mais sobre a matrícula." target="_blank" rel="noopener noreferrer">
               <motion.div
                 whileHover={{ 
                   scale: 1.05,
@@ -137,10 +136,10 @@ const Hero = () => {
                     }}
                   />
                   <GraduationCap className="mr-2 relative z-10" size={18} />
-                  <span className="relative z-10">Matrículas Abertas 2026</span>
+                  <span className="relative z-10">Matrículas Abertas 2027</span>
                 </Button>
               </motion.div>
-            </Link>
+            </a>
             <motion.div
               whileHover={{ 
                 scale: 1.05,
