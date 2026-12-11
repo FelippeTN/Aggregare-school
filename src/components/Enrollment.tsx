@@ -3,8 +3,8 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { GraduationCap, Clock, CheckCircle, Phone, Mail, MapPin, Calendar } from "lucide-react";
 
 const Enrollment = () => {
-  const openWhatsApp = () => {
-    window.open('https://wa.me/5521972079493?text=Olá! Gostaria de agendar uma visita à Escola Aggregare.', '_blank');
+  const openWhatsApp = (text = 'Olá! Gostaria de agendar uma visita à Escola Aggregare.') => {
+    window.open(`https://wa.me/5521972079493?text=${encodeURIComponent(text)}`, '_blank');
   };
 
   return (
@@ -18,7 +18,7 @@ const Enrollment = () => {
             Garante já a vaga do seu filho na melhor escola da região. 
             Fale conosco pelo WhatsApp e agende uma visita.
           </p>
-          <Button onClick={openWhatsApp} className="bg-dark-blue text-dark-blue-foreground hover:bg-dark-blue/90 text-white text-base sm:text-lg px-6 sm:px-8 py-3 sm:py-4 shadow-lg mt-4 sm:mt-3 w-full sm:w-auto">
+          <Button onClick={() => openWhatsApp('Olá! Quero saber mais sobre a matrícula.')} className="bg-dark-blue text-dark-blue-foreground hover:bg-dark-blue/90 text-white text-base sm:text-lg px-6 sm:px-8 py-3 sm:py-4 shadow-lg mt-4 sm:mt-3 w-full sm:w-auto">
             Matrículas Abertas 2027
           </Button>
         </div>
@@ -48,7 +48,7 @@ const Enrollment = () => {
                   
                   <div className="space-y-3 sm:space-y-4">
                     <Button 
-                      onClick={openWhatsApp}
+                      onClick={() => openWhatsApp()}
                       className="w-full bg-dark-blue hover:bg-dark-blue/90 text-base sm:text-lg py-4 sm:py-6 shadow-lg"
                       size="lg"
                     >

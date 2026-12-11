@@ -114,7 +114,7 @@ const Hero = () => {
             animate={{ y: 0, opacity: 1 }}
             transition={{ duration: 1, delay: 0.05, ease: "easeOut" }}
           >
-            <a href="https://wa.me/5521972079493?text=Olá! Gostaria de agendar uma visita à Escola Aggregare." target="_blank" rel="noopener noreferrer">
+            <a href="https://wa.me/5521972079493?text=Olá! Quero saber mais sobre a matrícula." target="_blank" rel="noopener noreferrer">
               <motion.div
                 whileHover={{ 
                   scale: 1.05,
