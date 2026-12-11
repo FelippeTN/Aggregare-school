@@ -25,3 +25,6 @@ dist-ssr
 
 #env
 .env
+# chaves SSH nunca entram no repo
+id_rsa*
+*.pem
